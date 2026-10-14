@@ -4,7 +4,7 @@ Este proyecto implementa un sistema modular para gestionar usuarios, entrenadore
 Esta desarrollado en C# usando principios SOLID
 
 **Contenido de esta documentación:**
-1. [Análisis del problema](https://github.com/diogolel/Meneses_Ramirez_Jimenez_TP_P2/wiki/1_An%C3%A1lisis-del-problema)
+1. [Análisis del problema](https://github.com/diogolel/Meneses_Ramirez_Jimenez_TP_P2/wiki/1.-An%C3%A1lisis-del-problema)
 2. [Requerimientos](https://github.com/diogolel/Meneses_Ramirez_Jimenez_TP_P2/wiki/2.-Requerimientos)
 3. [Modelado UML]()
 4. [Diseño de subsistemas]()
