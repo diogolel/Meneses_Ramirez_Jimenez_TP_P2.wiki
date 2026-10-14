@@ -5,7 +5,7 @@ mejorar condición física). y asignar entrenadores a cada usuario, buscar usuar
 rutinas y entrenadores.
 
 ## Actores
-Actores principales:
+**Actores principales:**
 
 • Administrador del gimnasio: Gestiona usuarios, entrenadores y rutinas.
 
